@@ -1,0 +1,25 @@
+{
+  "name": "rogue-ai",
+  "version": "1.0.0",
+  "description": "Rogue AI - story boss raid for Decentraland",
+  "scripts": {
+    "start": "sdk-commands start",
+    "deploy": "sdk-commands deploy",
+    "build": "sdk-commands build",
+    "server-logs": "sdk-commands scene-insights tail"
+  },
+  "devDependencies": {
+    "@dcl/js-runtime": "7.33.1-44149226847.commit-7d1c56d",
+    "@dcl/sdk": "7.33.1-44149226847.commit-7d1c56d"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=6.0.0"
+  },
+  "prettier": {
+    "semi": false,
+    "singleQuote": true,
+    "printWidth": 120,
+    "trailingComma": "none"
+  }
+}
