@@ -181,7 +181,7 @@
 						"NORMAL":21,
 						"TEXCOORD_0":22
 					},
-					"indices":7,
+					"indices":23,
 					"material":5
 				}
 			]
@@ -212,28 +212,28 @@
 	"images":[
 		{
 			"mimeType":"image/png",
-			"name":"panel_dark_n.png",
-			"uri":"tex/panel_dark_n.png"
+			"name":"panel_dark_n",
+			"uri":"panel_dark_n.png"
 		},
 		{
 			"mimeType":"image/png",
-			"name":"panel_dark.png",
-			"uri":"tex/panel_dark.png"
+			"name":"panel_dark",
+			"uri":"panel_dark.png"
 		},
 		{
 			"mimeType":"image/png",
-			"name":"hazard2.png",
-			"uri":"tex/hazard2.png"
+			"name":"hazard2",
+			"uri":"hazard2.png"
 		},
 		{
 			"mimeType":"image/png",
-			"name":"panel_n.png",
-			"uri":"tex/panel_n.png"
+			"name":"panel_n",
+			"uri":"panel_n.png"
 		},
 		{
 			"mimeType":"image/png",
-			"name":"panel_white.png",
-			"uri":"tex/panel_white.png"
+			"name":"panel_white",
+			"uri":"panel_white.png"
 		}
 	],
 	"accessors":[
@@ -274,7 +274,7 @@
 		{
 			"bufferView":4,
 			"componentType":5126,
-			"count":24,
+			"count":20,
 			"max":[
 				2.0199999809265137,
 				0.5,
@@ -290,19 +290,19 @@
 		{
 			"bufferView":5,
 			"componentType":5126,
-			"count":24,
+			"count":20,
 			"type":"VEC3"
 		},
 		{
 			"bufferView":6,
 			"componentType":5126,
-			"count":24,
+			"count":20,
 			"type":"VEC2"
 		},
 		{
 			"bufferView":7,
 			"componentType":5123,
-			"count":36,
+			"count":30,
 			"type":"SCALAR"
 		},
 		{
@@ -434,6 +434,12 @@
 			"componentType":5126,
 			"count":24,
 			"type":"VEC2"
+		},
+		{
+			"bufferView":23,
+			"componentType":5123,
+			"count":36,
+			"type":"SCALAR"
 		}
 	],
 	"bufferViews":[
@@ -463,117 +469,123 @@
 		},
 		{
 			"buffer":0,
-			"byteLength":288,
+			"byteLength":240,
 			"byteOffset":3336,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":288,
-			"byteOffset":3624,
+			"byteLength":240,
+			"byteOffset":3576,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":192,
-			"byteOffset":3912,
+			"byteLength":160,
+			"byteOffset":3816,
 			"target":34962
 		},
 		{
 			"buffer":0,
-			"byteLength":72,
-			"byteOffset":4104,
+			"byteLength":60,
+			"byteOffset":3976,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":864,
-			"byteOffset":4176,
+			"byteOffset":4036,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":864,
-			"byteOffset":5040,
+			"byteOffset":4900,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":576,
-			"byteOffset":5904,
+			"byteOffset":5764,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":216,
-			"byteOffset":6480,
+			"byteOffset":6340,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":2304,
-			"byteOffset":6696,
+			"byteOffset":6556,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":2304,
-			"byteOffset":9000,
+			"byteOffset":8860,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":1536,
-			"byteOffset":11304,
+			"byteOffset":11164,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":528,
-			"byteOffset":12840,
+			"byteOffset":12700,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":576,
-			"byteOffset":13368,
+			"byteOffset":13228,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":576,
-			"byteOffset":13944,
+			"byteOffset":13804,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":384,
-			"byteOffset":14520,
+			"byteOffset":14380,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":144,
-			"byteOffset":14904,
+			"byteOffset":14764,
 			"target":34963
 		},
 		{
 			"buffer":0,
 			"byteLength":288,
-			"byteOffset":15048,
+			"byteOffset":14908,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":288,
-			"byteOffset":15336,
+			"byteOffset":15196,
 			"target":34962
 		},
 		{
 			"buffer":0,
 			"byteLength":192,
-			"byteOffset":15624,
+			"byteOffset":15484,
 			"target":34962
+		},
+		{
+			"buffer":0,
+			"byteLength":72,
+			"byteOffset":15676,
+			"target":34963
 		}
 	],
 	"samplers":[
@@ -584,7 +596,7 @@
 	],
 	"buffers":[
 		{
-			"byteLength":15816,
+			"byteLength":15748,
 			"uri":"parts_rack.bin"
 		}
 	]
