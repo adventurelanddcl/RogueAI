@@ -536,41 +536,6 @@ function rankFor(ms: number, downs: number, players: number) {
   return { letter: 'C', word: 'SURVIVED', color: C(0.85, 0.75, 0.65) }
 }
 
-function Corner() {
-  const alive = isServerAlive()
-  return (
-    <UiEntity uiTransform={{ positionType: 'absolute', position: { top: 700, right: rightClear() }, width: 300, height: 170, flexDirection: 'column', alignItems: 'flex-end' }}>
-      {!alive ? (
-        <Label value="Connecting to the game server..." fontSize={18} color={C(1, 0.8, 0.3)} textAlign="middle-right" textWrap="nowrap" uiTransform={{ width: 300, height: 30 }} />
-      ) : null}
-      {inRaid() && isFightPhase(phase()) ? (
-        <Button
-          value="LEAVE RAID"
-          fontSize={16}
-          variant="secondary"
-          uiTransform={{ width: 150, height: 40, margin: { top: 6 } }}
-          uiBackground={{ color: C(0.25, 0.2, 0.18, 0.9) }}
-          onMouseDown={() => {
-            cue('ui', 'click')
-            room.send('leave', { reason: 0 })
-          }}
-        />
-      ) : null}
-      <Button
-        value={U.sound ? 'SOUND: ON' : 'SOUND: OFF'}
-        fontSize={14}
-        variant="secondary"
-        uiTransform={{ width: 150, height: 34, margin: { top: 6 } }}
-        uiBackground={{ color: C(0.2, 0.18, 0.16, 0.85) }}
-        onMouseDown={() => {
-          U.sound = !U.sound
-          cue('ui', 'click')
-        }}
-      />
-    </UiEntity>
-  )
-}
-
 function Vignette() {
   const a = U.hurtFlash
   if (a <= 0.02) return null
@@ -609,7 +574,6 @@ function Hud() {
       <DownedPanel />
       <RevivePanel />
       <ResultsPanel />
-      <Corner />
     </UiEntity>
   )
 }
