@@ -3,8 +3,8 @@
   "skipPublishWarning": false,
   "deployments": {
     "world:adventureland.dcl.eth:0,0": {
-      "publishedAt": 1796079236855,
-      "deploymentHash": "bafkreicztbmjkwipuqmeeyuva7c2z3yl4xq5zsbrnk3zsqdab5jqfe7yvu",
+      "publishedAt": 1796080451888,
+      "deploymentHash": "bafkreiat37rhuedgf5cgzbxtbumhhuw3ndap6ipusjqat7ruwo3kz6cv3a",
       "parcel": "0,0",
       "worldName": "adventureland.dcl.eth"
     }

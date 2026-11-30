@@ -470,14 +470,14 @@ function createScoreboard() {
   Material.setPbrMaterial(panel, { albedoColor: Color4.create(0.02, 0.05, 0.08, 1), emissiveColor: Color3.create(0.02, 0.08, 0.12), emissiveIntensity: 1 })
   const mk = (x: number, y: number, align: TextAlignMode, size: number, color = Color4.create(0.7, 0.95, 1, 1)) => {
     const e = engine.addEntity()
-    Transform.create(e, { parent: board, position: Vector3.create(x, y, -0.05) })
+    Transform.create(e, { parent: board, position: Vector3.create(x, y, 0.05), rotation: eul(0, 180, 0) })
     TextShape.create(e, { text: '', fontSize: size, textAlign: align, textColor: color, outlineColor: Color3.Black(), outlineWidth: 0.08 })
     return e
   }
   const head = mk(0, 1.85, TextAlignMode.TAM_MIDDLE_CENTER, 3.2, Color4.create(1, 0.75, 0.3, 1))
   TextShape.getMutable(head).text = 'FASTEST SHUTDOWNS'
   // one row a squad: its time, then every guard's name one after another (wrapped onto more lines)
-  boardNames = mk(-3.5, 1.3, TextAlignMode.TAM_TOP_LEFT, 1.7)
+  boardNames = mk(3.5, 1.3, TextAlignMode.TAM_TOP_LEFT, 1.7)
   boardFoot = mk(0, -1.95, TextAlignMode.TAM_MIDDLE_CENTER, 1.6)
 
   // two emergency screens on the back wall, either side of the board (the big screen that hung there
