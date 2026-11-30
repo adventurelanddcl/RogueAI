@@ -2899,28 +2899,28 @@
         },
         "555": {
           "json": {
-            "src": "assets/models/parts_rack.gltf",
+            "src": "assets/models/parts_rack.glb",
             "visibleMeshesCollisionMask": 3,
             "invisibleMeshesCollisionMask": 0
           }
         },
         "556": {
           "json": {
-            "src": "assets/models/parts_rack.gltf",
+            "src": "assets/models/parts_rack.glb",
             "visibleMeshesCollisionMask": 3,
             "invisibleMeshesCollisionMask": 0
           }
         },
         "557": {
           "json": {
-            "src": "assets/models/parts_rack.gltf",
+            "src": "assets/models/parts_rack.glb",
             "visibleMeshesCollisionMask": 3,
             "invisibleMeshesCollisionMask": 0
           }
         },
         "558": {
           "json": {
-            "src": "assets/models/parts_rack.gltf",
+            "src": "assets/models/parts_rack.glb",
             "visibleMeshesCollisionMask": 3,
             "invisibleMeshesCollisionMask": 0
           }
