@@ -18,6 +18,7 @@
     "multiplayer"
   ],
   "scene": {
+    "base": "0,0",
     "parcels": [
       "0,0",
       "0,1",
@@ -10019,8 +10020,7 @@
       "99,97",
       "99,98",
       "99,99"
-    ],
-    "base": "0,0"
+    ]
   },
   "spawnPoints": [
     {
@@ -10055,5 +10055,8 @@
   "skyboxConfig": {
     "fixedTime": 61200
   },
-  "landscapeTerrain": false
+  "landscapeTerrain": false,
+  "worldConfiguration": {
+    "name": "adventureland.dcl.eth"
+  }
 }

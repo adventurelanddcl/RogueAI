@@ -26,3 +26,6 @@ tools/
 *.blend1
 art/
 
+# Editor and agent files, never part of the deployed scene
+cursor.config
+cursorignore

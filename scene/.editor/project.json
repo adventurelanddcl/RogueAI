@@ -1,0 +1,12 @@
+{
+  "id": "c831bdbd-d4d0-4a71-9362-952028323bfd",
+  "skipPublishWarning": false,
+  "deployments": {
+    "world:adventureland.dcl.eth:0,0": {
+      "publishedAt": 1796079236855,
+      "deploymentHash": "bafkreicztbmjkwipuqmeeyuva7c2z3yl4xq5zsbrnk3zsqdab5jqfe7yvu",
+      "parcel": "0,0",
+      "worldName": "adventureland.dcl.eth"
+    }
+  }
+}
